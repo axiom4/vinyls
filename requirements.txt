@@ -1,9 +1,9 @@
-asgiref==3.13.0
+asgiref==3.14.0
 cbor2==6.3.0
 cffi==2.1.1
 click==8.5.1
 cryptography==51.0.1
-dj-database-url==3.1.2
+dj-database-url==3.2.0
 Django==6.1.4
 h11==0.16.0
 pillow==13.0.0
@@ -13,7 +13,7 @@ pyasn1_modules==0.4.2
 pycparser==3.12
 pyOpenSSL==26.5.1
 python-dotenv==1.2.4
-redis==8.2.0
+redis==8.2.1
 sqlparse==0.6.1
-uvicorn==0.56.0
-webauthn==3.0.1
+uvicorn==0.58.0
+webauthn==3.1.0
