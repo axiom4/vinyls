@@ -4,7 +4,7 @@ from django.conf import settings
 from django.contrib.auth.views import redirect_to_login
 
 # Percorsi raggiungibili senza login; /admin/ no, così passa dal login con 2FA
-PUBLIC_PREFIXES = ('/accounts/login/', '/accounts/2fa/', '/accounts/passkey/login/', '/i18n/', '/robots.txt')
+PUBLIC_PREFIXES = ('/accounts/login/', '/accounts/2fa/', '/accounts/passkey/login/', '/i18n/', '/robots.txt', '/llms.txt')
 
 
 class LoginRequiredMiddleware:
