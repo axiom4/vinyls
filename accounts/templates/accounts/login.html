@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="{% static 'css/style.css' %}?v={{ CSS_VERSION }}">
 </head>
 <body>
-<div class="container login-wrap">
+<main class="container login-wrap">
     <div class="login-card"><div class="p-4 p-sm-5">
         <div class="d-flex justify-content-end mb-2">{% include "library/_lang_switch.html" with mode="dropdown" %}</div>
         <div class="text-center mb-4"><img src="{% static 'img/favicon.svg' %}" alt="" width="56" height="56" class="mb-3"><h1 class="h3 mb-0">Vinyl</h1></div>
@@ -27,7 +27,7 @@
             <button class="btn btn-outline-secondary w-100">{% trans "Accedi" %}</button>
         </form>
     </div></div>
-</div>
+</main>
 <script nonce="{{ request.csp_nonce }}" src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
 <script nonce="{{ request.csp_nonce }}" src="{% static 'js/lang.js' %}?v={{ CSS_VERSION }}"></script>
 </body>

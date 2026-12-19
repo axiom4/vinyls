@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="{% static 'css/style.css' %}?v={{ CSS_VERSION }}">
 </head>
 <body>
-<div class="container login-wrap">
+<main class="container login-wrap">
     <div class="login-card"><div class="p-4 p-sm-5">
         <div class="text-center mb-4"><img src="{% static 'img/favicon.svg' %}" alt="" width="56" height="56" class="mb-3"><h1 class="h3 mb-0">{% trans "Secondo fattore" %}</h1></div>
         <p class="text-center text-muted">{% trans "Conferma con la tua passkey (impronta, volto o PIN) per completare l'accesso." %}</p>
@@ -22,7 +22,7 @@
         <div id="passkey-error" class="text-danger small mb-3" hidden></div>
         <a href="{% url 'accounts:login' %}" class="btn btn-link w-100">{% trans "Annulla" %}</a>
     </div></div>
-</div>
+</main>
 {% trans "Accesso con passkey non riuscito: " as t_pkerr %}
 <script nonce="{{ request.csp_nonce }}">
 const csrf = '{{ csrf_token }}';
