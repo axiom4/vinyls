@@ -12,7 +12,7 @@ pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pycparser==3.12
 pyOpenSSL==26.5.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 redis==8.2.1
 sqlparse==0.6.1
 uvicorn==0.58.0
